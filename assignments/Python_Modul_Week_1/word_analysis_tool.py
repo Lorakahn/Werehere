@@ -1,0 +1,10 @@
+x = input("Enter a sentence: ")
+unique_words = set(x.split())
+character_count = len(x) - x.count(' ')
+word_count = len(x.split())
+longest_word = max(x.split(), key=len)
+
+print("Character count (excluding spaces):", character_count)
+print("Word count:", word_count)
+print("Unique words:", *unique_words)
+print("Longest word:", longest_word)
