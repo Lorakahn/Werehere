@@ -54,3 +54,74 @@
 # else:
 #     print(f"You passed! Note: {grade} | Letter: {letter}")
 
+    # Cube with loop
+ 
+# my_list = [2,4,6,8,9]
+# cubes = [number**3 for number in my_list]
+# print (cubes)
+
+    #Cube with map
+
+# my_list = [2,4,6,8,9]
+# def cube (number):
+#     return number **3
+# cubes = list(map(cube, my_list))
+# print (cubes)
+
+    #Filter with map
+
+# names = ["sena", "onder", "ferudin", "sezer", "Ahmet", "Enes"]
+
+# long_names = [name for name in names if len(name) >4]
+
+# def isLongName(name):
+#     if len(name) >4:
+#         return name
+    
+# print(list(map(isLongName,names)))
+
+    #Odd numbers with loop
+# numbers = [3,6,9,12,15]
+# odd_numbers = [number for number in numbers if number%2!=0]
+# print(odd_numbers)
+
+    #Odd numbers with filter
+
+# numbers = [3,6,9,12,15]
+# def isOdd(number):
+#     return number%2!=0
+
+# print(list(filter(isOdd,numbers)))
+
+    # lambda
+# numbers = [4,2,5,7,9]
+
+# func = lambda number  : number **3
+
+# print (func(5))
+# print (list(map(func, numbers)))
+
+    # Lambda usage 
+
+# rate = 50 #Dolar kuru
+
+# cars = [
+#     ("Car1", 1500000,0),
+#     ("Car2", 0,13000),
+#     ("Car3", 1800000,0),
+#     ("Car4", 0,9000)
+# ]
+
+# print(list(filter(lambda car : car[1]>170000 if car[1]!=0 else car[2]*rate > 1500000,cars)))
+
+    #Using a dict with lambda function
+
+# my_dict = {
+#     "001":"Yakup",
+#     "002":"Hasan",
+#     "003":"Mehmet",
+#     "004":"Onder",
+#     "005":"Enes"
+# }
+
+# list(map(lambda value: print(value), my_dict.values()))
