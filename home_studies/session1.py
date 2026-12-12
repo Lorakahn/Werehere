@@ -125,3 +125,50 @@
 # }
 
 # list(map(lambda value: print(value), my_dict.values()))
+
+
+    #Average of a list with lambda function
+
+# numbers = [1,2,3,4,5]
+
+# avg = lambda num : sum(numbers)/len(numbers) 
+
+# print(avg(numbers))
+
+    #Odd number filter
+
+# my_list = [1,2,3,4,5]
+# print(list(filter((lambda num : num%2!=0) , my_list)))
+
+    #Positive intigers with lambda
+
+# numbers = [-2,-1,0,1,2]
+
+# print(list(filter(lambda num : num>0,numbers)))
+
+    #Sort list by tuple
+# unsorted_list = [('English', 88), ('Science', 90), ('Maths', 97), ('Social sciences', 82)]
+
+# print(sorted(unsorted_list, key=lambda item: item[1], reverse=True))
+
+    #Sqrt with math lib
+
+# import math
+# numbers = [9, 16, 25, 36, 144]
+
+# print(list(map(lambda x : math.sqrt(x),numbers )))
+
+    #Odd or even with map
+
+# numbers = [1, 2, 3, 4, 5]
+# print(list(map(lambda x : "Cift" if x%2==0 else "Tek",numbers)))
+
+    #Reduce 
+
+# from functools import reduce
+
+# num_list = [1,2,3,4,5,6]
+# multiplied = reduce(lambda x, y: x * y, num_list)
+
+# print(multiplied)
+
