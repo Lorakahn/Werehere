@@ -1,0 +1,34 @@
+{
+  "name": "Community Library",
+  "books": [
+    {
+      "type": "novel",
+      "book_id": "B001",
+      "title": "Dune",
+      "author": "Frank Herbert",
+      "publication_year": 1965,
+      "is_borrowed": true,
+      "borrowed_by": "1",
+      "genre": "Science Fiction"
+    },
+    {
+      "type": "magazine",
+      "book_id": "B002",
+      "title": "Science",
+      "author": "Editorial Team",
+      "publication_year": 2026,
+      "is_borrowed": false,
+      "borrowed_by": null,
+      "issue": 4
+    }
+  ],
+  "users": [
+    {
+      "name": "1",
+      "password": "1",
+      "borrowed_books": [
+        "B001"
+      ]
+    }
+  ]
+}
